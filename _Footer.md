@@ -10,4 +10,4 @@
 
 [Diagrama de estados 2](https://drive.google.com/file/d/10jLNDkOEjydE2l75xIV4RwlAKT-JfTQ1/view?usp=sharing)
 
-[Vídeo explicando projeto e diagramas](https://youtu.be/H0MrROWQqU4)
+[Vídeo explicando projeto e diagramas](https://youtu.be/VCK1LbNApAs)
