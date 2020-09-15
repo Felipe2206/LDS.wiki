@@ -9,3 +9,5 @@
 [Diagrama de estados 1](https://drive.google.com/file/d/1JPqMgkmHM8XfAyv2sadpjn4QMZGzczGH/view?usp=sharing)
 
 [Diagrama de estados 2](https://drive.google.com/file/d/10jLNDkOEjydE2l75xIV4RwlAKT-JfTQ1/view?usp=sharing)
+
+[Vídeo explicando projeto e diagramas](https://youtu.be/H0MrROWQqU4)
