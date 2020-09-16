@@ -4,7 +4,7 @@ Meu projeto tem o objetivo de estimular o interesse e a conscientização das pe
 
 
 Participantes: 
-Felipe Romeiro Mauri - 31922279
-Leonardo Telles de Assis - 31946631
+1. Felipe Romeiro Mauri - 31922279
+2. Leonardo Telles de Assis - 31946631
 
 
