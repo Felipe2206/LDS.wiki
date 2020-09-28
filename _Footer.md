@@ -14,6 +14,10 @@
 
 ![Diagrama de Classes](https://github.com/Felipe2206/LDS/blob/master/classes.PNG)
 
+**Caso de uso - Adoção**
+
+![Caso de uso - Adoção](https://github.com/Felipe2206/LDS/blob/master/Caso%20de%20uso%20adoção.PNG)
+
 **Diagrama de estados - 1**
 
 ![Diagrama de estados 1](https://github.com/Felipe2206/LDS/blob/master/estados%201.PNG)
