@@ -27,6 +27,7 @@
 ![Diagrama de estados 2](https://github.com/Felipe2206/LDS/blob/master/estados2.PNG)
 
 **Diagrama de sequência - Adoção**
+
 ![Diagrama de sequência - Adoção](https://github.com/Felipe2206/LDS/blob/master/SequenciaAdocao.PNG)
 
 
