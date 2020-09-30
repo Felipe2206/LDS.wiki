@@ -4,7 +4,7 @@
 
 **Diagrama de atividades - Doação**
 
-![Diagrama de atividades - Doação](https://github.com/Felipe2206/LDS/blob/master/diagrama%20de%20atividades%20doaçao.PNG)
+![Diagrama de atividades - Doação](https://github.com/Felipe2206/LDS/blob/master/Doação.png)
 
 **Diagrama de atividades - Adoção**
 
