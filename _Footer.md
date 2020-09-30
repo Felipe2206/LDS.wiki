@@ -8,7 +8,7 @@
 
 **Diagrama de atividades - Adoção**
 
-![Diagrama de atividades - Adoção](https://github.com/Felipe2206/LDS/blob/master/adoçao.PNG)
+![Diagrama de atividades - Adoção](https://github.com/Felipe2206/LDS/blob/master/Adoção.png)
 
 **Diagrama de classes**
 
